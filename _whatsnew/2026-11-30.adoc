@@ -1,0 +1,16 @@
+= 支援 Google Cloud 資料邊界
+:allow-uri-read: 
+
+
+
+
+[[support-for-google-cloud-data-boundary]]
+=== 支援 Google Cloud 資料邊界
+
+現在，您可以在受 Assured Workloads 控制套件治理的 Google Cloud 專案中部署 Cloud Volumes ONTAP。Cloud Volumes ONTAP 工作負載隨後會在與您組織套用於其他 Google Cloud 工作負載相同的資料駐留和存取控制內運作。
+
+Cloud Volumes ONTAP 目前支援歐盟資料邊界控制套件。
+
+支援資料邊界不會引入新的 Cloud Volumes ONTAP 授權或功能費用。您的 Cloud Volumes ONTAP 授權和 Google Cloud 基礎架構費用繼續適用。Google 單獨管理 Assured Workloads 授權和支援條款。
+
+如需詳細資訊，請參閱 link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-data-boundary-gcp.html["使用 Google Cloud 資料邊界設定 Cloud Volumes ONTAP"^]。

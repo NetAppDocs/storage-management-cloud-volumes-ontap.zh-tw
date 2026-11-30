@@ -479,7 +479,14 @@ Cloud Volumes ONTAP 9.18.1 及更高版本支援單節點部署的 C3 系列虛�
 
 如需 Google Cloud 區域支援，請參閱 https://www.netapp.com/cloud-volumes-ontap/supported-regions/["Cloud Volumes 全球區域"^]。
 
-.相關連結
+
+NOTE: 如果您使用資料邊界來滿足資料駐留要求，則還需遵守其他區域限制。如需詳細資訊，請參閱 link:task-data-boundary-gcp.html["使用 Google Cloud 資料邊界設定 Cloud Volumes ONTAP"]。
+
+
+
+[[more-information]]
+== 更多資訊
+
 * https://cloud.google.com/compute/docs/disks/["Google Cloud 文件：儲存選項"^]
 * https://cloud.google.com/compute/docs/general-purpose-machines#n1_machines["Google Cloud 文件：N1 系列通用機器類型"^]
 * https://cloud.google.com/compute/docs/general-purpose-machines#n2_series["Google Cloud 文件：N2 系列通用機器類型"^]

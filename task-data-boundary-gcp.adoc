@@ -1,0 +1,64 @@
+---
+sidebar: sidebar 
+permalink: task-data-boundary-gcp.html 
+keywords: regulatory requirements, assured workloads, data boundary, eu data boundary, data residency requirements, deployment manager permissions, data sovereignty 
+summary: 為了滿足資料駐留和存取防護要求，請在受 Assured Workloads 控制套件治理的 Google Cloud 專案中部署 Cloud Volumes ONTAP。 
+---
+= 使用 Google Cloud 資料邊界設定 Cloud Volumes ONTAP
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+如果您的組織有治理資料駐留和存取防護的法規要求，您可以將 Cloud Volumes ONTAP 部署在由 Assured Workloads 控制套件管理的 Google Cloud 專案中。透過 Assured Workloads 控制套件，資料將保留在您的專案和您選擇的區域中（除非您設定跨區域複寫）。Cloud Volumes ONTAP 只會將節點、磁碟和分層儲存桶部署在 Assured Workloads 組織原則強制執行的區域中。
+
+支援 Google Cloud 資料邊界不會增加 Cloud Volumes ONTAP 授權或功能費用。您的 Cloud Volumes ONTAP 授權和 Google Cloud 基礎架構費用仍然適用。Google 單獨管理 Assured Workloads 的授權和支援條款。當您使用 Google Cloud KMS 客戶管理的金鑰或透過 KMIP 使用外部金鑰管理程式時，您將保留加密金鑰的保管權。
+
+
+
+[[supported-control-packages]]
+== 支援的控制套件
+
+目前，Cloud Volumes ONTAP 支援 link:https://docs.cloud.google.com/assured-workloads/docs/data-boundaries/eu-data-boundary["歐盟資料邊界控制方案"^]。請確保您的部署與歐盟邊界控制套件中的區域保持一致。
+
+
+
+[[permissions]]
+== 權限
+
+* 停用 Deployment Manager API。
+* 移除 link:https://docs.cloud.google.com/iam/docs/manage-access-service-accounts["服務帳戶"^] 中的任何 Deployment Manager IAM 權限。
++
+
+TIP: 若要審查所需的服務帳戶權限，請參閱link:https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-gcp.html["Google Cloud 權限"^]。
+
+
+
+
+
+[[deployment-requirements]]
+== 部署需求
+
+如果您使用的是客戶管理的加密金鑰，請在受支援的區域為資料邊界資源配置 Cloud KMS 環，並授予 Cloud Volumes ONTAP 服務帳戶存取。如需詳細資訊，請參閱 link:task-setting-up-gcp-encryption.html["將客戶管理的加密金鑰與 Cloud Volumes ONTAP 搭配使用"]。
+
+
+
+[[configure-the-assured-workloads-folder]]
+== 設定 Assured Workloads 資料夾
+
+若要為 Google Cloud 的 Cloud Volumes ONTAP 部署設定資料邊界，請建立一個 Assured Workloads 資料夾。在該資料夾中的一個專案中，將 Cloud Volumes ONTAP 部署到控制套件允許的區域。如需詳細資訊，請參閱 link:https://docs.cloud.google.com/assured-workloads/docs/create-folder["建立一個新的 Assured Workloads 資料夾"^]。
+
+Google Cloud 會對該資料夾中的專案強制執行套件的控制，例如允許的區域和服務。網路、加密金鑰和存取組態應保持在邊界與允許的區域內。
+
+.相關資訊
+* link:https://docs.cloud.google.com/assured-workloads/docs/data-boundaries["Google Cloud 資料邊界"]
+* link:https://docs.cloud.google.com/assured-workloads/docs/create-folder["建立一個新的 Assured Workloads 資料夾"^]
+* link:task-planning-your-config-gcp.html["在 Google Cloud 中規劃您的Cloud Volumes ONTAP配置"]
+* link:task-deploying-gcp.html["在 Google Cloud 啟動Cloud Volumes ONTAP"]
+* link:https://docs.cloud.google.com/iam/docs/manage-access-service-accounts["管理對 Google Cloud 中服務帳戶的存取"^]
+* link:https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-gcp.html["Google Cloud 權限"^]
+
