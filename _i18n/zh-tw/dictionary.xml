@@ -6152,8 +6152,6 @@
   <block id="54fe37b73954e37cae21db9bbd66c952" category="inline-link">瞭解 Cloud Volumes ONTAP 授權選項</block>
   <block id="34076b805502c0cfbcd6caea2f061842" category="admonition">有關單節點和 HA 配置的最大系統容量和資料分層容量限制，請參閱 <block ref="23480a14d285390e1b7e1d67acd7bce6" category="inline-xref-macro-rx"></block>。</block>
   <block id="d9a17c1c9e8ef6866e4dbeef41c741b2" category="cell">執行個體</block>
-  <block id="4f42986706a322f09678a2f25be54dd9" category="cell">每個節點的最大磁碟數</block>
-  <block id="a9b87ab892cc3b768d5fb6b4d85fcdd5" category="cell">僅使用磁碟時的最大系統容量</block>
   <block id="92c56680c1760869861a8044ea57048a" category="cell">c5、m5 和 r5 執行個體</block>
   <block id="3c59dc048e8850243be8079a5c74d079" category="cell">21</block>
   <block id="656b5219a3072e1d0ff3209fb7749f9b" category="cell">336 TiB</block>
@@ -6169,13 +6167,10 @@
   <block id="275e3ef1a302e67e93bcf0f30d566f74" category="inline-link">了解如何將額外的系統授權新增至 Cloud Volumes ONTAP</block>
   <block id="de9d6749570efc87e63811b5947fc250" category="paragraph">從 Cloud Volumes ONTAP 9.12.1 開始， AWS Secret Cloud 和 Top Secret Cloud 區域支援購買多個節點型授權。</block>
   <block id="fff4bb20e652c529e2e22e76e56ed9b5" category="section-title">單節點搭配 PAYGO Premium</block>
-  <block id="ed25cf65ff8cb4908d3211e5fc114a11" category="cell">使用磁碟和資料分層的最大系統容量</block>
   <block id="40959eff270cd482e3813b16716a7ee3" category="cell">21 ^1^</block>
   <block id="c7867e37fc822edce03899d5be8cd610" category="cell">19 ^2^</block>
   <block id="64d21a165becbe18d275a66aac4f8e8e" category="list-text">21 個資料磁碟是全新部署 Cloud Volumes ONTAP 的限制。如果您升級的是使用 9.7 或更早版本建立的系統，則該系統仍支援 22 個磁碟。由於從 9.8 版本開始新增了核心磁碟，因此使用這些執行個體類型的新系統支援的資料磁碟數量會減少一個。</block>
   <block id="a9698a2172c5fcc72b7ecd7910403955" category="section-title">單節點搭配 BYOL</block>
-  <block id="aaa9a5ed21c4e4c107aab47a353049bc" category="cell">單一授權的最大系統容量</block>
-  <block id="cabc996760a00c42a2b15b388054d050" category="cell">多個授權的最大系統容量</block>
   <block id="bb49543449782c0f1b87b3ef8f49a6be" category="cell">*僅磁碟*</block>
   <block id="e3185eb0708df4883935910ebf26f8db" category="cell">*磁碟 + 資料分層*</block>
   <block id="9010e525ec80d0fdea3d56191f64ce39" category="cell">2 PiB</block>
@@ -6203,10 +6198,6 @@
   <block id="3bf6fac8bc39cb7e3c1edfe9268b14b0" category="section-title">依 EC2 執行個體類型的 Storage VM 限制</block>
   <block id="a5b344442a7f99e2e79adb073bfb1038" category="paragraph">建立額外的儲存 VM 時、您需要將私有 IP 位址分配給連接埠 e0a 。下表列出每個介面的私有 IP 數量上限、以及部署 Cloud Volumes ONTAP 後連接埠 e0a 上可用的 IP 位址數量。可用 IP 位址的數量會直接影響該組態的儲存 VM 數量上限。</block>
   <block id="a82d514a52f97758466710e041c313fc" category="paragraph">以下所列的執行個體適用於 c5 、 m5 和 r5 執行個體系列。</block>
-  <block id="1366f0348bc5150f4bfb015f73007698" category="cell">每個介面的最大私有 IP</block>
-  <block id="9688398ca921459c2303ebcabfda2d4c" category="cell">部署後剩餘的 IP ^1^</block>
-  <block id="1ae34ab0959fe294d48889700148877c" category="cell">無管理 LIF 的最大儲存 VM ^2,3^</block>
-  <block id="317581185520ee72d14e675ed1e0703f" category="cell">具有管理 LIF 的最大儲存 VM ^2,3^</block>
   <block id="161facfac0bb1a5934d0e7a8ae4e3a53" category="cell">*單節點*</block>
   <block id="691f76c3ba9ed69ffe57b9a3ac0156a5" category="cell">*.xlarge</block>
   <block id="9bf31c7ff062936a96d3c8bd1f8f2ff3" category="cell">15</block>
@@ -6297,10 +6288,8 @@
   <block id="b0e0c6760d9a4298c0d0582142ffe301" category="list-text">您可以查看僅使用磁碟時的最大系統容量，以及使用磁碟和冷資料分層至物件儲存時的最大系統容量。</block>
   <block id="e98bce0be8732d20b80eac572bcc68ff" category="list-text">使用託管磁碟的單節點和 HA 系統，每個磁碟的最大容量為 32 TiB。支援的磁碟數量取決於 VM 大小。</block>
   <block id="2238d2bddb746e5efc3e1ffb351260bc" category="list-text">使用分頁 Blob 的 HA 系統每個分頁 Blob 的容量上限為 8 TiB。支援的磁碟數量取決於 VM 大小。</block>
-  <block id="35d763acd264e7f10fbf35d2da58bfe3" category="list-text">對於某些 VM 大小的單節點系統，列出的 896 TiB 磁碟型限制是經過 _測試_ 的限制。</block>
   <block id="d29b6be74fc4db7d655ea399e5f3cac6" category="admonition">有關單節點、單可用區中採用頁 Blob 的 HA 對以及單可用區和多可用區中採用共享託管磁碟的 HA 對的最大系統容量和資料分層容量限制，請參閱 <block ref="7184709fc91b33a5dc1db3aa29bb38fb" category="inline-xref-macro-rx"></block>。</block>
   <block id="50c51ed959c686d478aaf3f5e64ce255" category="cell">VM 大小</block>
-  <block id="1522e1d48d50a8b533ccfa8eeaad6405" category="cell">每個節點的資料磁碟數上限</block>
   <block id="6ea9ab1baa0efb9e19094440c317e21b" category="cell">29</block>
   <block id="33f66f5b18b24875dca7a81c8f84c5b9" category="cell">896 TiB</block>
   <block id="d5dcfd54bc69651d879cec73cf9d8daa" category="cell">DS5_v2</block>
@@ -6318,7 +6307,6 @@
   <block id="c9fd038ef1b0a4aff10de6acb165cc6e" category="cell">L8s_v3</block>
   <block id="4f6a4cbdaf08582b62aaf83ac3c3d326" category="cell">384 TiB</block>
   <block id="fe7277fe906097ba0e91ac3e22919a44" category="section-title">單一可用性區域中的 HA 配對與分頁 Blob</block>
-  <block id="7d77a94398a1ae91747e4416328465b2" category="cell">HA 配對的資料磁碟數量上限</block>
   <block id="53139a86c213c175cf03e2105471a8f1" category="cell">232 TiB</block>
   <block id="ee5716fafa3df5e3f684da403a479cf7" category="cell">488 TiB</block>
   <block id="0a789230ce14d85dfbfef0f49344f939" category="cell">104 TiB</block>
@@ -8464,4 +8452,27 @@
   <block id="c047282af1fbc7c465d648951aecb7e4" category="paragraph">主控台可讓您為 Cloud Volumes ONTAP 選擇寫入速度設定，但 Google Cloud 中的高可用性（HA）配對除外。在選擇寫入速度之前，請先了解一般和高設定之間的差異，以及高寫入速度的風險和建議。<block ref="12222f10612c9f092ca31c9e99478649" category="inline-link-macro-rx"></block>。</block>
   <block id="90ceac0af0bf2412e854b9a7e499c868" category="section-title">2026 年 11 月 30 日</block>
   <block id="58ac139fcc18efc520c868ff99b7f3c2" category="sidebar">Cloud Volumes ONTAP 與 Google Cloud Data Boundary</block>
+  <block id="0be714cf25fa1d25515d5d68e00a2ae6" category="cell">每個節點支援的最大磁碟數量</block>
+  <block id="036c0f13232a83b5a2a4fcfa96d1c96c" category="cell">採用磁碟和資料分層的最大系統容量</block>
+  <block id="737b5faca8eda5579c394bf91dd1454f" category="cell">單一授權的最大系統容量</block>
+  <block id="a974babe00f0c052b441cca451175945" category="cell">多個授權的最大系統容量</block>
+  <block id="a11c977a50d5b006ebb4debd257c6e30" category="cell">每個介面的最大私有 IP 位址數</block>
+  <block id="882732702f8a78ab4772fded685d116c" category="cell">部署後剩餘的 IP 位址數量 ^1^</block>
+  <block id="d9971670a4f4005034771a53a0891812" category="cell">沒有管理 LIF 的最大儲存設備虛擬機器數量 ^2,3^</block>
+  <block id="0084eaa98f93a12df8d84740fd79db15" category="cell">具有 mgmt LIF 的最大儲存設備 VMs 數量 ^2,3^</block>
+  <block id="a97283bd285e3fbad6b13c021da9210a" category="list-text">針對特定虛擬機器大小的單節點和 HA 系統列出的 896 TiB 磁碟限制是_經過測試_的限制。</block>
+  <block id="6f2f4f2c62ff5049b59fba11ce404d4f" category="cell">每個節點支援的最大資料磁碟數量</block>
+  <block id="db0b4cb574e2c8a34b9046c9cf2e5781" category="cell">僅使用磁碟時的最大系統容量</block>
+  <block id="e3e42a42e85f2fc2ccae6c6ef862421e" category="cell">E8bds_v5</block>
+  <block id="a2589c2f743f001a6db0e737f2873ca2" category="cell">E16bds_v5</block>
+  <block id="73740bf10a390b88d6b358e3a0025725" category="cell">E32bds_v5</block>
+  <block id="3072287f8dc87941e54442e1dabb67e0" category="cell">E48bds_v5</block>
+  <block id="1163f253465d61322f1e20dc75b91f86" category="cell">E64bds_v5</block>
+  <block id="a5056fd24cbcf464044bd24c8792c005" category="cell">E104ids_v5</block>
+  <block id="be90c5f279fdcc160155a59db57bd03f" category="cell">E4ds_v6</block>
+  <block id="ee27853003d60c1010b3b908c3b3c81f" category="cell">E20ds_v6</block>
+  <block id="70812705d20f186ab832777e997d22a2" category="cell">E32ds_v6</block>
+  <block id="ae46a22d035edfa7b7a49e0f19c658b4" category="cell">E48ds_v6</block>
+  <block id="c350c88b9c120f7f1550a8b76637ceab" category="cell">E64ds_v6</block>
+  <block id="e5b886692c1530e384011352b5fa4aef" category="cell">HA 配對支援的最大資料磁碟數量</block>
 </blocks>
