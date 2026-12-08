@@ -1576,10 +1576,10 @@ https://docs.netapp.com/us-en/cloud-volumes-ontap-9141-relnotes/["了解此版�
 
 
 
-[[support-for-edv5-series-vms-in-azure]]
-=== Azure 中對 Edv5 系列 VM 的支持
+[[support-for-edsv5-series-vms-in-azure]]
+=== Azure 對 Edsv5 系列虛擬機器的支援
 
-從 9.14.1 版本開始， Cloud Volumes ONTAP現在支援以下 Edv5 系列虛擬機器。
+從 9.14.1 版本開始，Cloud Volumes ONTAP 現在支援以下 Edsv5 系列虛擬機器。
 
 * E4ds_v5
 * E8ds_v5

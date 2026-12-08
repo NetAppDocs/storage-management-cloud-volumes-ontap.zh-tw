@@ -4136,8 +4136,6 @@
   <block id="cf8f238c2116738b5ed3bacdbd527d14" category="section-title">Cloud Volumes ONTAP 9.14.1 正式版</block>
   <block id="fc0f9e3eef3a6eff3efe2fe7cf358466" category="paragraph">BlueXP現在可以在 AWS、Azure 和 Google Cloud 中部署和管理Cloud Volumes ONTAP 9.14.1 通用可用性版本。</block>
   <block id="60312cd5568ee3c0f5f813da72552193" category="paragraph"><block ref="171679ac61de97fa7c70db7bcf8d4dc9" category="inline-link-rx"></block> 。</block>
-  <block id="4b2d018110adbf4819b09a7a28283445" category="section-title">Azure 中對 Edv5 系列 VM 的支持</block>
-  <block id="d94bc26a7eea05003dc921a469161911" category="paragraph">從 9.14.1 版本開始， Cloud Volumes ONTAP現在支援以下 Edv5 系列虛擬機器。</block>
   <block id="0ce1565dc58071deb098bde3e5a6a4b6" category="list-text">E4ds_v5</block>
   <block id="625fbc51242c48d9e17a8b8b2fe6e5c7" category="list-text">E8ds_v5</block>
   <block id="d6f19e3dc85d5a64809ab696a35a54ab" category="list-text">E20s_v5</block>
@@ -8475,4 +8473,6 @@
   <block id="ae46a22d035edfa7b7a49e0f19c658b4" category="cell">E48ds_v6</block>
   <block id="c350c88b9c120f7f1550a8b76637ceab" category="cell">E64ds_v6</block>
   <block id="e5b886692c1530e384011352b5fa4aef" category="cell">HA 配對支援的最大資料磁碟數量</block>
+  <block id="80630f9a34e70648d20c159618dc76a2" category="section-title">Azure 對 Edsv5 系列虛擬機器的支援</block>
+  <block id="f6e9da0dfc2253e357c926b47bfff625" category="paragraph">從 9.14.1 版本開始，Cloud Volumes ONTAP 現在支援以下 Edsv5 系列虛擬機器。</block>
 </blocks>
