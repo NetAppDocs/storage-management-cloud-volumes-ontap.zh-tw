@@ -8078,10 +8078,8 @@
   <block id="066f3a9431c48361a10c813b2b187f91" category="section-title">2026年11月2日</block>
   <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link">Console 代理 4.12.0</block>
   <block id="b2aa5fc60892f4965eac1f9ee3c256a9" category="paragraph"><block ref="b2aa5fc60892f4965eac1f9ee3c256a9" category="inline-link-rx"></block></block>
-  <block id="5ada900716280c702c5f6b2a13cccf71" category="list-text">在開始轉換之前，我們建議您對 Cloud Volumes ONTAP 系統的根目錄磁碟和開機磁碟進行快照。</block>
   <block id="ef65f3f94d877de929be359626901d12" category="list-text">在專案中啟用 IAM 服務帳戶憑證 API：</block>
   <block id="76f8caea778b35171e350499ebd5a417" category="list-text">允許您建立的服務帳戶模擬 Console 代理程式服務帳戶。為此，請將<block ref="923187d4bd3b6bfa56e7df07d12df709" prefix=" " category="inline-code"></block> 角色授予您建立的服務帳戶。</block>
-  <block id="435a8b22867c508e39228ff294ad3369" category="paragraph">此工具會顯示所有 Cloud Volumes ONTAP 系統及其 SVM 詳細資訊的清單。執行完成後，您可以查看所有已轉換系統的狀態。每個已轉換的系統都會以 _&lt;system-name-imdeploy&gt;_ 格式顯示在 Google Cloud Console 的 Infrastructure Manager 下。此格式表示 NetApp Console 現在使用 Infrastructure Manager API 來管理該 Cloud Volumes ONTAP 系統。</block>
   <block id="24872a3badce2466861f424f45ddc1df" category="paragraph">ONTAP 已發布以下與 Cloud Volumes ONTAP 版本 9.12.1、9.13.1、9.14.1、9.15.1、9.16.1、9.17.1、9.18.1 和 9.19.1 相容的 Hotfix：</block>
   <block id="78008c5260700db5baf4534819697473" category="list-text">9.12.1P20HF1</block>
   <block id="0a353d36bdabea4b41e087d5e43942fb" category="list-text">9.13.1P21HF1</block>
@@ -8467,10 +8465,28 @@
   <block id="e5b886692c1530e384011352b5fa4aef" category="cell">HA 配對支援的最大資料磁碟數量</block>
   <block id="80630f9a34e70648d20c159618dc76a2" category="section-title">Azure 對 Edsv5 系列虛擬機器的支援</block>
   <block id="f6e9da0dfc2253e357c926b47bfff625" category="paragraph">從 9.14.1 版本開始，Cloud Volumes ONTAP 現在支援以下 Edsv5 系列虛擬機器。</block>
-  <block id="95a1a736c287635edba830c24663cec5" category="paragraph">在跨專案部署中，為控制台代理程式所在的專案建立先前的 YAML 檔案。您需要為 Cloud Volumes ONTAP 資源位於的專案建立第二個 YAML 檔案，並賦予其以下權限：</block>
   <block id="496064b26ed88d218c2e197b60cdd1f3" category="paragraph">若要在 Azure 的本機備援儲存設備（LRS）單一可用度區（AZ）中部署 Cloud Volumes ONTAP VM 執行個體，請為您的訂閱啟動 <block ref="fdfb47698b60e554acc8cff3a6065992" prefix=" " category="inline-code"></block> 功能。在高可用度（HA）模式下，此功能可讓您在相同可用度區的分隔容錯網域中部署節點。</block>
   <block id="bf192443cb0b864fdba6aad4653b84d6" category="admonition">請以具有「擁有者」權限的使用者身分執行此工作。</block>
   <block id="0f350b91a8a0e06ab9ee457813be82d6" category="list-text">從 Azure 入口網站存取 Azure Cloud Shell。如需詳細指示，請參閱<block ref="79e899e2f648988ddbca1e7b38e41ae7" category="inline-link-rx"></block>。</block>
   <block id="d2cb21604fcfc61709b260cdc5dc5040" category="list-text">透過設定帳戶範圍並註冊功能，來註冊<block ref="fdfb47698b60e554acc8cff3a6065992" prefix=" " category="inline-code"></block> 功能：</block>
   <block id="8470baea581aedfac8ad13eab54ae4ff" category="list-text">使用命令<block ref="64678ac842c8db5a8f68d7b221448bf7" prefix=" " category="inline-code"></block>驗證註冊狀態。如果註冊成功，輸出將類似以下範例：</block>
+  <block id="6803a556b1832d4475e297c3b98b669b" category="list-text">如果 Console 代理程式服務帳戶缺少權限，並且您開始轉換，則部署將保持不變，並且該工具不會將其標記為成功。</block>
+  <block id="c1745a13ac25d2c3b1721f696444a38f" category="inline-xref">復原轉換</block>
+  <block id="8fb4e80eea6104a792453b45e5cd2523" category="paragraph">Cloud Volumes ONTAP 虛擬機器、磁碟和負載平衡器會持續執行，且 Deployment Manager 部署保持不變。修復服務帳戶權限 <block ref="3fe154f7cc961b48b31313ea0d069733" category="inline-xref-macro-rx"></block>，然後再次執行轉換。如果工具在建立 Infrastructure Manager 部署之前的權限檢查期間停止，則不會留下任何內容。</block>
+  <block id="93b0b2e8fcb0b333767b591ece8af717" category="list-text">執行工具的虛擬機器不必位於 Cloud Volumes ONTAP 專案中。您可以在 Console 代理程式專案中建立虛擬機器。其服務帳戶必須在 Console 代理程式專案中擁有所需的權限。對於跨專案部署，該服務帳戶還需要在 Cloud Volumes ONTAP 專案中擁有跨專案權限。</block>
+  <block id="cd218c56ec9305d690afda22509bc4af" category="list-text">您可以使用一台轉換虛擬機器來轉換多個專案中的 Cloud Volumes ONTAP 系統。請為每個系統使用同一台虛擬機器，並對每個系統執行一次工具。該虛擬機器上的服務帳戶必須擁有您轉換的每個專案中所需的權限。對於不在 Console 代理程式專案中的系統，請傳遞<block ref="f7e3e3d772cff3d2bbd8e4d34df1cb4f" prefix=" " category="inline-code"></block>。如果您之後回復轉換，請使用同一台虛擬機器。</block>
+  <block id="f09365dd1ce51efc5f0788032d48583a" category="list-text">在開始轉換之前，請先對 Cloud Volumes ONTAP 系統的根目錄磁碟和開機磁碟進行快照。</block>
+  <block id="b281d55d64fd738c052f8102d4a2f069" category="list-text">對於私有模式部署或受保護的環境（例如 VPC Service Controls 邊界），請將<block ref="b366c1901726ed94faabaca293b342ab" prefix=" " category="inline-code"></block>新增至執行工具的服務帳戶。這些部署使用私有工作資源池，而該權限可讓工具讀取資源池。</block>
+  <block id="90f4a6edbde9848e637fd130bf00cba8" category="paragraph">此外，請啟用 Cloud Build API，完成私有模式或受保護環境中 Infrastructure Manager 組態中所述的工作資源池和網路設定，並在執行工具時傳遞<block ref="8fc12ad6381abbb87712055c7f5e50f1" prefix=" " category="inline-code"></block>。允許此處列出的網域（包括<block ref="cee17a2118e2f87df1ef45ab60919d83" prefix=" " category="inline-code"></block>）通過邊界。</block>
+  <block id="2f4df542722148a618f23d4bacd325eb" category="paragraph">在跨專案部署中，為控制台代理程式所在的專案建立先前的 YAML 檔案。</block>
+  <block id="ee97fabad57b3051e184f672b82b7b20" category="paragraph">Deployment Manager 使用部署 Cloud Volumes ONTAP 的專案憑證來建立其部署，以便該部署始終位於 Cloud Volumes ONTAP 專案中。</block>
+  <block id="320c1a9cac97f49df9c2b9cadeae7203" category="paragraph">Infrastructure Manager 使用服務帳戶的憑證建立部署。此服務帳戶是 Console 代理程式服務帳戶，因此 Infrastructure Manager 部署位於 Console 代理程式專案中。Cloud Volumes ONTAP 虛擬機器和磁碟則位於 Cloud Volumes ONTAP 專案中。當這兩個專案不同時，請傳遞<block ref="f771f2cb6e50d935d8e7d8a76e19a7e5" prefix=" " category="inline-code"></block>。</block>
+  <block id="1a93f04497cda7fc8a257a5cc99635e9" category="paragraph">您需要為 Cloud Volumes ONTAP 資源位於的專案建立第二個 YAML 檔案，並賦予其以下權限：</block>
+  <block id="a1adc8afa1f90d9cdf805e182dd776d6" category="paragraph">對於私有模式部署或受保護的環境（例如 VPC Service Controls 邊界），請將<block ref="b366c1901726ed94faabaca293b342ab" prefix=" " category="inline-code"></block>新增至執行該工具的服務帳戶。這些部署使用私有工作資源池，且該權限允許該工具讀取該資源池。</block>
+  <block id="318883591f99a07bc8fce9337dabc13e" category="paragraph">轉換成功完成後，工具會報告成功，並顯示所有 Cloud Volumes ONTAP 系統和 SVM 詳細資訊的清單。執行完畢後，您可以查看所有已轉換系統的狀態。每個已轉換的系統都會以<block ref="05f95315730e3fb590203f9169b0ba3c" prefix=" " category="inline-code"></block> 格式顯示在 Google Cloud Console 的 Infrastructure Manager 下，且與 Cloud Volumes ONTAP 系統位於相同區域。此格式表示 NetApp Console 現在使用 Infrastructure Manager API 來管理該 Cloud Volumes ONTAP 系統。部署為「作用中」、「已解鎖」，且將<block ref="f631dfc7503c5d85f16c682b85b80daf" prefix=" " category="inline-code"></block> 標籤設定為<block ref="802024b279b2158800d75b4725bc77ba" prefix=" " category="inline-code"></block>。</block>
+  <block id="7d33e892840ae54083f3d9b31ec9bd17" category="paragraph">若出現以下任一情況，則轉換失敗：</block>
+  <block id="dfd68a1660e3a53392d249ad8cf23f42" category="list-text">工具退出時出現錯誤</block>
+  <block id="e9625abf99fa01d73fbd7119dfce2709" category="list-text"><block ref="72a8ccd4685ef8e1092f438349121a54" prefix="" category="inline-code"></block> 存在但沒有 <block ref="f631dfc7503c5d85f16c682b85b80daf" prefix=" " category="inline-code"></block> 標籤</block>
+  <block id="f6550ec217398efe7e03ba2c4496392a" category="list-text"><block ref="72a8ccd4685ef8e1092f438349121a54" prefix="" category="inline-code"></block> 已鎖定或處於故障狀態</block>
+  <block id="391c5b4764ec895f63c5a51d66a88928" category="paragraph">在這種情況下， Cloud Volumes ONTAP 系統仍由其 Deployment Manager 部署代管。您需要復原轉換。雖然您可以刪除失敗的轉換，但不建議這麼做，因為刪除轉換並不會放棄原則。相反地，<block ref="3fe154f7cc961b48b31313ea0d069733" category="inline-xref-macro-rx"></block>。</block>
 </blocks>
