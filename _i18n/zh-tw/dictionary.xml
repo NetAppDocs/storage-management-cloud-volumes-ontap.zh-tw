@@ -951,8 +951,6 @@
   <block id="cc9198979434b483c842956cafd0f2b9" category="list-text">_標準 SSD 託管磁碟_為需要低 IOPS 的工作負載提供一致的效能。</block>
   <block id="3bd02bf5ff179461fb4f60bda2ac3a05" category="list-text">如果您不需要高 IOPS 並且想要降低成本，那麼「標準 HDD 託管磁碟」是一個不錯的選擇。</block>
   <block id="aba7d83fbcf4393f33b8acf1f6ff00a3" category="paragraph">每種託管磁碟類型的最大磁碟大小為 32 TiB。</block>
-  <block id="98fa1980d4ceb972751f579468dd1eac" category="paragraph">您可以將託管磁碟與 Azure Blob 儲存空間配對，以<block ref="8ea89944316dc5317d2fdef703995c09" category="inline-link-macro-rx"></block>。</block>
-  <block id="d83f214fdb8074463fb047c3669d0f00" category="list-text">HA 對使用兩種類型的磁碟，它們以更高的成本為 I/O 密集型工作負載提供高效能：</block>
   <block id="de017bcc9ee62a910294463646126cd7" category="list-text">_Premium page blob_，最大磁碟大小為 8 TiB</block>
   <block id="2e40430d8621fa0117dad7bd5bd6ce3d" category="list-text">_託管磁碟_，最大磁碟大小為 32 TiB</block>
   <block id="54239851395044f4ec26756a8da66c66" category="inline-link-macro">了解如何為 Azure 中的系統選擇磁碟類型和磁碟大小</block>
@@ -1161,7 +1159,6 @@
   <block id="36990f8e17e22fb2331f018490c5e62f" category="list-text">兩個 512 GiB 高級 SSD 共享託管磁碟，用於根卷（每個節點一個）</block>
   <block id="81cbf20c7b0e3f330cb2d36e7b7652c8" category="list-text">兩個 512 GiB 高級 SSD 託管磁碟用於NVRAM （每個節點一個）</block>
   <block id="b87a6f3230b0b2bd8e74203492190624" category="paragraph">如果您的虛擬機器支援高級 SSD v2 託管磁碟作為資料磁碟，它將使用 32 GiB 高級 SSD v2 託管磁碟作為NVRAM ，並使用 512 GiB 高級 SSD v2 共用託管磁碟作為根磁碟區。</block>
-  <block id="fadac06c68e9ffce4bb17bd0d6ec5f2b" category="paragraph">當滿足以下條件時，您可以在單一可用區域中部署 HA 對並使用進階 SSD v2 託管磁碟：</block>
   <block id="8cbf25515dd16addda3c2248838e3f91" category="list-text">一個 10 GiB SSD 永久磁碟，用於儲存啟動數據</block>
   <block id="ef9d74d784d52c06952d8bb60a8ae191" category="list-text">一個 64 GiB SSD 持久性磁碟，用於儲存根數據</block>
   <block id="6ed3cf48fa863c830ccaa6617174573e" category="list-text">一個 500 GiB SSD 持久性磁碟，用於NVRAM</block>
@@ -5092,7 +5089,6 @@
   <block id="5874c47f3a74b4281eee8d6ac23a91e6" category="list-text">中國大陸地區僅支援採用 BYOL 的單節點系統。中國大陸地區的部署不受 BYOL 授權限制。</block>
   <block id="5e25fc232292638c853b01bb2cc446ba" category="paragraph">此系統計為兩個系統：一個用於單節點系統，一個用於額外的儲存 VM。</block>
   <block id="bb26250bc478ebfa47a8a3fcf9c9bb06" category="paragraph">Keystone 訂閱支援 HA 配對。目前單節點系統不支援此授權選項。</block>
-  <block id="37fdf37599add201cacc01f65bd7205e" category="paragraph">在 Azure 中，一個 Aggregate 最多可以包含 12 個大小相同的磁碟。磁碟類型和最大磁碟大小取決於您使用的是單節點系統還是 HA 配對：</block>
   <block id="1df33292a2fca2da6ee337f54fc40930" category="list-text">單節點系統</block>
   <block id="81474a3dec093d198c9c6ba07e1a3a61" category="list-text">單節點系統可以使用下列類型的 Azure 託管磁碟：</block>
   <block id="07780be0f84fd8b1ddc76cbd33c02957" category="paragraph">如果您使用單節點系統，Cloud Volumes ONTAP 支援所有執行個體類型的高寫入速度。</block>
@@ -5752,17 +5748,12 @@
   <block id="1b976ec3c5a29cc801abf14a5b73d976" category="list-text"><block ref="1b976ec3c5a29cc801abf14a5b73d976" category="inline-link-rx"></block></block>
   <block id="511ad3b8ad49da139e74e84deac5f108" category="inline-link">Amazon EC2 R5 執行個體</block>
   <block id="fc58e772b0e187c9acd0ead80273cfa3" category="list-text"><block ref="fc58e772b0e187c9acd0ead80273cfa3" category="inline-link-rx"></block></block>
-  <block id="b889869e31827a33530d6fd02141fdb5" category="summary">Azure 支援多種 Cloud Volumes ONTAP 組態。</block>
-  <block id="0f877b9fedc98d1e3e37d9bbc2e4de3f" category="paragraph">除了使用者資料的儲存設備外，NetApp 還在 Azure 上購買雲端儲存設備來儲存系統資料。</block>
-  <block id="fa92cb5dc4843c0c254723175756c0a9" category="section-title">用於系統資料的內部磁碟 Azure（單一節點）</block>
   <block id="6fe73afc898d1f67b0152894335fded9" category="paragraph">Azure 中的系統資料使用下列內部磁碟：</block>
-  <block id="fc2ce10e4a55cc04dce597ffa3dac218" category="section-title">用於系統資料的內部磁碟 Azure HA 配對</block>
   <block id="8727d54051f70ee2a57835c2bac32c9b" category="section-title">Azure 使用者資料儲存設備</block>
   <block id="c334038ed8a782403ae705a8de1f584b" category="section-title">授權支援的組態</block>
   <block id="4b40cbab0027c4d9d78baf0e5d6fda5d" category="paragraph">Cloud Volumes ONTAP 在 Azure 中既可以作為單節點系統使用，也可以作為高可用性（HA）節點對使用，以實現容錯和不中斷營運。</block>
   <block id="e7089e61c962cfdae0de5b1d0748b6f2" category="paragraph">Cloud Volumes ONTAP 可以在雲端供應商的保留或隨選 VM 執行個體上執行。不支援使用其他 VM 執行個體類型的解決方案。</block>
   <block id="f9f7c1c9687f8f087477f0ae4cac6b45" category="inline-link">Microsoft Azure 說明文件</block>
-  <block id="e2f4ab859b01d65da06c213f94a69131" category="paragraph">有關支援的執行個體規格，請參閱 <block ref="84495d3a9882d3bd6b6590d973db25e5" category="inline-link-rx"></block>。</block>
   <block id="bde67b5966889851166e3f5c7b09ff05" category="paragraph">在 Azure 中將 Cloud Volumes ONTAP 部署為單節點系統時，您可以從下列基於容量或基於節點的授權配置中進行選擇。</block>
   <block id="849836109f5a7c7779b41aa322a0b75f" category="cell">最佳化 ^5^</block>
   <block id="333cde16cf112bb117788fe2729a875c" category="cell">支援的虛擬機器類型</block>
@@ -5780,14 +5771,7 @@
   <block id="7c9ea67787bbf71717c6975389d413af" category="list-text">E48bds_v5 ^7^</block>
   <block id="519405312759dbe64953e3db6bed97a5" category="list-text">E64bds_v5 ^7^</block>
   <block id="ad3e18365947f98cd146bb09d36a6798" category="example-title">Edsv4 系列</block>
-  <block id="75cf995c16e77b49815f8da9d6034987" category="list-text">E32ds_v4 ^3^</block>
-  <block id="69154596d5275244946c242977fa35f0" category="list-text">E48ds_v4 ^3^</block>
-  <block id="3fecdd68da3f6d241960a66e0625a507" category="list-text">E80ids_v4 ^3^</block>
   <block id="01fccaba70ed8fb928632a75b5d1a213" category="example-title">Edsv5 系列</block>
-  <block id="fa399104e53f295813fa209a617a3bfe" category="list-text">E20ds_v5 ^3^</block>
-  <block id="24dbf97d0023e83cab10de240d1d2054" category="list-text">E32ds_v5 ^3^</block>
-  <block id="b911e2432937ce8e1c8ac00664872f8b" category="list-text">E48ds_v5 ^3^</block>
-  <block id="6f223a60d36f80343c253128f00e82ce" category="list-text">E64ds_v5 ^3^</block>
   <block id="1b6e6ed136dc27160aa24ba7c0aa1fd0" category="list-text">E104ids_v5 ^7^</block>
   <block id="e9608387c81779c09348e6e33faf76df" category="example-title">Edsv6 系列</block>
   <block id="02fab2cadf45bea30480ac0cf50e7203" category="list-text">E4ds_v6 ^6^</block>
@@ -5798,16 +5782,12 @@
   <block id="567c28529cbc2d54b6f507e897297508" category="example-title">Esv3 系列</block>
   <block id="14b3e8da6869b2f214b7efc306aea775" category="list-text">E4s_v3 ^1^</block>
   <block id="3e25b8eaf9ed482edf1d7cc1aa7dd3f1" category="list-text">E8s_v3 ^1^</block>
-  <block id="475a08176fc17d0c6254ca6f0c476b75" category="list-text">E32s_v3 ^1,3^</block>
-  <block id="c88c885a2fefa2da765b4c347fda5ae4" category="list-text">E48s_v3 ^1,3^</block>
-  <block id="4692ba0d874f9b133db280379656a9ce" category="list-text">E64is_v3 ^1,3^</block>
   <block id="7c7463f1a66713791639f6ac5fd233c8" category="example-title">Lsv3 系列</block>
   <block id="9d123a356c832621891a3328c128b78b" category="list-text">L8s_v3 ^2^</block>
   <block id="1b604734bf53595ed7c7d204bb25e549" category="list-text">L16s_v3 ^2^</block>
   <block id="645c4fc55b2cf93995a9e487870102f5" category="list-text">L32s_v3 ^2^</block>
   <block id="5f47eaf30741e1b189cb3927920a050e" category="list-text">L48s_v3 ^2^</block>
   <block id="5d77e4246523d19041d8aaab83469a88" category="list-text">L64s_v3 ^2^</block>
-  <block id="e5f50792b91a7ddfe1598a0b1b794d50" category="list-text">E4ds_v4 ^3^</block>
   <block id="ddcb1aa3060beebabe2a5c45c6c9e439" category="list-text">E8ds_v4 ^3^</block>
   <block id="34e6880c88acc332512e9f643fb56b1f" category="example-title">Edsv5 系列</block>
   <block id="96623089d34324947cb85e45a7aa6d71" category="example-title">Edsv6 系列</block>
@@ -5817,19 +5797,16 @@
   <block id="1884aab981286236b4bcfe85e346c59a" category="list-text">^1^ 在 NetApp Console 上部署新的 Cloud Volumes ONTAP 執行個體時，將不再提供 DSv2 和 Esv3 機器系列的選擇。這些系列機器將僅在舊版現有系統中保留並提供支援。Azure 中的 Cloud Volumes ONTAP 新部署僅支援從 9.12.1 版本開始。我們建議您切換到 Es_v4 或任何其他與 Cloud Volumes ONTAP 9.12.1 及更高版本相容的系列機器。但是，DS_v2 和 Es_v3 系列機器仍然可用於透過 API 進行的新部署。</block>
   <block id="7ac4ad805c5f62c422ac040e484787d7" category="paragraph">在 Azure 上設定 Flash Cache 所需的最低 ONTAP 版本為 9.13.1 GA。</block>
   <block id="11509498a3f1573cdde878f927dc10bd" category="inline-link">Ultra SSD</block>
-  <block id="9ea31caa0e1962ae75e1a321be9430b7" category="list-text">^3^ 這些 VM 類型使用<block ref="d656d82278337f3ecf8db6b2a30a45f2" category="inline-link-rx"></block> 做為 VNVRAM，從而提供更好的寫入效能。</block>
   <block id="2f3a829bc17b59e7781cb4c84d7fdaac" category="paragraph">如果在部署新的 Cloud Volumes ONTAP 系統時選擇了這些 VM 類型中的任何一種，則無法變更為不使用 Ultra SSD 作為 VNVRAM 的其他 VM 類型。例如，您無法從 E8ds_v4 變更為 E8s_v3，但可以從 E8ds_v4 變更為 E32ds_v4，因為這兩種 VM 類型都使用 Ultra SSD。反之，如果您使用任何其他 VM 類型部署 Cloud Volumes ONTAP，則無法變更為使用 Ultra SSD 作為 VNVRAM 的其他 VM 類型。例如，您無法將不使用 Ultra SSD 作為 VNVRAM 的 E8s_v3 變更為使用 Ultra SSD 的 E8ds_v4。</block>
   <block id="15c46c6e8cc3bc71a1f7ac25fd043a38" category="inline-link">標準</block>
   <block id="4bdfb2bd07bacb86cc6544fcf6ff0886" category="inline-link">Azure 文件：Edsv6 大小系列</block>
   <block id="92ad9c31e57427cf475ee8d5349fc4b9" category="list-text">^6^ Edsv6 VM 類型支援 Cloud Volumes ONTAP 9.17.1 及更新版本的新部署。您無法將現有部署切換為任何其他 VM 類型，例如從 Edsv5 切換為 Edsv6；僅支援 Edsv6 變體之間的大小變更（例如 E20ds_v6 → E32ds_v6）。如需此 VM 類型的相關資訊，請參閱<block ref="45ec24eb73012d89f19225059116e005" category="inline-link-rx"></block>。</block>
-  <block id="338aa3c87bbe1645a2248b5cdc2e08d7" category="list-text">^7^ Ebdsv5 和 E104ids_v5 VM 可用於 Cloud Volumes ONTAP 9.18.1 及更高版本的新部署和升級。您可以將現有的 Edsv4、Edsv5 或其他 Ebdsv5 VM 類型變更或升級至 Ebdsv5。您可以將 Ebdsv5 或 Eidsv5 VM 升級至 E104ids_v5。</block>
   <block id="24559871a19879472a902be1674774bd" category="cell">2 TiB ^5^</block>
   <block id="61dcfaac24363a16e4b318c1317f0309" category="cell">368 TiB</block>
   <block id="7751129b8546a0da65fb379b1cc9c243" category="cell">每個授權 368 TiB</block>
   <block id="74236a30875ab4ba4eba0b2066b112a0" category="example-title">Dsv2 系列</block>
   <block id="19482872b5fad6ff5e1e34947a759a98" category="cell">標準 HDD 受管理磁碟、標準 SSD 受管理磁碟和進階 SSD 受管理磁碟</block>
   <block id="1b86b14d468d8ed84f5d72f2f7d74d10" category="list-text">^1^ 在 Azure 中部署新的 Cloud Volumes ONTAP 執行個體時，NetApp Console 將不再提供 DS_v2 和 Es_v3 機器系列的選擇。這些系列機器將僅在舊版現有系統中保留並提供支援。Azure 中的 Cloud Volumes ONTAP 新部署僅支援從 9.12.1 版本開始。我們建議您切換到 Es_v4 或任何其他與 Cloud Volumes ONTAP 9.12.1 及更高版本相容的系列機器。但是，DS_v2 和 Es_v3 系列機器仍然可用於透過 API 進行的新部署。</block>
-  <block id="85133a824a7524ff6b8a398dd3816914" category="list-text">^5^PAYGO Explore 不支援將資料分層到 Azure Blob 儲存體。</block>
   <block id="2eacfdd792ca3ab121472c95654b43ec" category="paragraph">在 Azure 中將 Cloud Volumes ONTAP 部署為 HA 配對時，您可以從下列組態中進行選擇。</block>
   <block id="8c41a0d9e980d7223b4ad7585ce70fa2" category="section-title">HA 配對與共享受管理磁碟</block>
   <block id="004557d03a688223801f3c9351c02ee9" category="cell">最佳化 ^7^</block>
@@ -5860,19 +5837,13 @@
   <block id="d894dfdb1bbb11ae0641d7c6e97d92e2" category="cell">進階 SSD 受控磁碟或進階 SSD v2 受控磁碟。</block>
   <block id="7a44fe38188ff958cad09ce844759662" category="list-text">^2^ 僅在需要 Azure 維護控制時才建議使用此 VM。由於價格較高，不建議用於其他任何用途。</block>
   <block id="e8226b64239abaa5e0216217eaa35aae" category="list-text">^3^ 多可用區支援從 ONTAP 版本 9.13.1 開始。</block>
-  <block id="ada5a0f28401b1863a90b26fafa4c5ef" category="list-text">^4^ 多可用區支援從 ONTAP 版本 9.14.1 RC1 開始。</block>
   <block id="312c1718d8151f9dd3f53ad516f59210" category="list-text">^8^ Edsv6 VM 類型支援 Cloud Volumes ONTAP 9.17.1 及更新版本的新部署。您無法將現有部署切換為任何其他 VM 類型，例如從 Edsv5 切換為 Edsv6；僅支援 Edsv6 變體之間的大小變更（例如 E20ds_v6 → E32ds_v6）。如需此 VM 類型的相關資訊，請參閱<block ref="45ec24eb73012d89f19225059116e005" category="inline-link-rx"></block>。</block>
-  <block id="b8a35e66cdb2aef61b6d6df1e379eb6d" category="list-text">^9^ Ebdsv5 和 E104ids_v5 VM 可用於 Cloud Volumes ONTAP 9.18.1 及更新版本的新部署和升級。您可以將現有的 Edsv4、Edsv5 或其他 Ebdsv5 VM 類型變更或升級至 Ebdsv5。您可以將 Ebdsv5 或 Eidsv5 VM 升級至 E104ids_v5。</block>
   <block id="643a529396d04bbbe61c8daa70456163" category="cell">系統最大容量（磁碟 + 物件儲存）</block>
   <block id="678bba9079ce79c3806a40a1b6306799" category="list-text">E8ds_v4 ^4^</block>
   <block id="b0975698f88b92c8fbe80f0dbf6305ad" category="list-text">L8s_v3 ^4,5^</block>
   <block id="fd5fff93ea6b0d7a9072274f514573ae" category="list-text">E32ds_v4 ^1,4^</block>
   <block id="6cddc6e542baa2aaad6e58fdc397ce90" category="list-text">E48ds_v4 ^1,4^</block>
   <block id="de04224de00bacc811083f3a49af24b0" category="list-text">E80ids_v4 ^1,2,4^</block>
-  <block id="6c390ecab52e3e5345764abdf66b4a13" category="list-text">E20ds_v5 ^1^</block>
-  <block id="e002cc59f5a826e5838dde797b6a9f2b" category="list-text">E32ds_v5 ^1^</block>
-  <block id="c0147218881d0d0fb9dddce993d7c08c" category="list-text">E48ds_v5 ^1^</block>
-  <block id="d071b0d9481cad34966de3c7caf72b29" category="list-text">E64ds_v5 ^1^</block>
   <block id="f8f16d462023635d23922013c582281d" category="list-text">L16s_v3 ^1,4,5^</block>
   <block id="5c5847596a7ce3d290253dfcdcfc153c" category="list-text">L32s_v3 ^1,4,5^</block>
   <block id="2bf4a4b22f921c225f089ec2954ee9e8" category="list-text">L48s_v3 ^1,4,5^</block>
@@ -6952,13 +6923,11 @@
   <block id="7bdc6c232945f7aae7c557b5089ac03d" category="list-text">某些執行個體類型包含本機 NVMe 儲存設備，Cloud Volumes ONTAP 將其用作 Flash Cache。Flash Cache 透過對最近讀取的使用者資料和 NetApp 中繼資料進行即時智慧快取，從而加快資料存取速度。它對隨機讀取密集型工作負載（包括資料庫、電子郵件和檔案服務）非常有效。若要利用 Flash Cache 的效能提升，必須在所有磁碟區上停用壓縮<block ref="50fe03cae7b6f0a456d811c939df92df" category="inline-link-rx"></block>。</block>
   <block id="32b5f67fede0587e7169b5f0474717ed" category="list-text">Cloud Volumes ONTAP 在使用單節點系統時,支援所有受支援執行個體類型的高寫入速度。在使用 HA 配對時,僅受支援的執行個體類型支援高寫入速度<block ref="d4f34de3fc334e40cfa4a668279db18b" category="inline-link-rx"></block>。</block>
   <block id="6cae18455240bc82c8b151a3ff6e2f00" category="list-text">^2^ 此 VM 類型包含本機 NVMe 儲存設備、 Cloud Volumes ONTAP 使用 _Flash Cache_ 。Flash Cache 透過對最近讀取的使用者資料和 NetApp 中繼資料進行即時智慧快取，從而加快資料存取速度。它對於隨機讀取密集的工作負載（包括資料庫、電子郵件和檔案服務）非常有效<block ref="0705d813f35f08a15fd2d0ff412b87b6" category="inline-link-rx"></block>。</block>
-  <block id="2169ba92b8dbb0d0d7d2ee21e3a35455" category="paragraph">同樣，如果您為符合<block ref="93d849c54b6f16f950d55b20cf315192" category="inline-link-rx"></block> Premium SSD v2 Managed Disks 要求的環境選擇 Premium SSD Managed Disks，Console 會自動部署 Premium SSD v2 Managed Disks。您無法切換到 Premium SSD v1 管理磁碟。</block>
   <block id="f121208dfd4a6a0ab74245951bf42e32" category="list-text">^4^ 有關單一節點部署中支援的磁碟類型，請參閱 <block ref="7b2db9fe866140288787f42dd2812c6a" category="inline-link-macro-rx"></block>。使用單一節點系統時，所有執行個體類型均支援高寫入速度。您可以在部署期間或之後隨時透過 Console 啟用高寫入速度。<block ref="d4f34de3fc334e40cfa4a668279db18b" category="inline-link-rx"></block>使用 SSD 時，將啟用增強的寫入效能。</block>
   <block id="d28511fb325cd7ff150c4bc8dd046774" category="list-text">^5^ 自 2025 年 8 月 11 日起，Cloud Volumes ONTAP Optimized 授權將被棄用，Azure Marketplace 將不再提供按需付費（PAYGO）訂閱的購買或續約服務。如需詳細資訊，請參閱<block ref="01935d0764ebde118cdd3e7d67f1c8a7" category="inline-link-rx"></block>。</block>
   <block id="feb9c136ac63b8fd95b10f9b35878fd9" category="list-text">^4^ 使用單節點系統時，所有執行個體類型均支援高寫入速度。您可以在部署期間或之後隨時從 Console 啟用高寫入速度<block ref="d4f34de3fc334e40cfa4a668279db18b" category="inline-link-rx"></block>。使用 SSD 時，可啟用增強的寫入效能。</block>
   <block id="ebbc90e194ddb8e52be3d7a7dc61cf93" category="list-text">^1^ Cloud Volumes ONTAP 在使用 HA 配對時，支援這些 VM 類型的高寫入速度。您可以在部署期間或之後隨時從 Console 啟用高寫入速度<block ref="d4f34de3fc334e40cfa4a668279db18b" category="inline-link-rx"></block>。</block>
   <block id="d627ae2c254ebf2ee2bc3fa39984f271" category="list-text">^5^ 此 VM 類型包含本機 NVMe 儲存設備、 Cloud Volumes ONTAP 使用 _Flash Cache_ 。Flash Cache 透過對最近讀取的使用者資料和 NetApp 中繼資料進行即時智慧快取，從而加快資料存取速度。它對於隨機讀取密集的工作負載（包括資料庫、電子郵件和檔案服務）非常有效<block ref="0705d813f35f08a15fd2d0ff412b87b6" category="inline-link-rx"></block>。</block>
-  <block id="337342a916f6be17c36e1c2cbe2b3354" category="list-text">^6^ 如果您為符合 Premium SSD v2 代管磁碟<block ref="93d849c54b6f16f950d55b20cf315192" category="inline-link-rx"></block>的環境選擇 Premium SSD 代管磁碟，主控台會自動部署 Premium SSD v2 代管磁碟。您無法切換至 Premium SSD v1 代管磁碟。如需單一與多個可用度區域 HA 部署之系統資料內部磁碟的相關資訊，請參閱 <block ref="cdd2d6d6cd77dd1a6c77272cb80ed8f9" category="inline-link-macro-rx"></block>。</block>
   <block id="970c28065689e202474042f0fb3d8d09" category="list-text">^7^ 自 2025 年 8 月 11 日起，Cloud Volumes ONTAP Optimized 授權將被棄用，Azure Marketplace 將不再提供按需付費（PAYGO）訂閱的購買或續約服務<block ref="01935d0764ebde118cdd3e7d67f1c8a7" category="inline-link-rx"></block>。</block>
   <block id="90ff49b92e26aebb85715bf68bee1d1c" category="list-text">^4^ 自 2025 年 8 月 11 日起，Cloud Volumes ONTAP Optimized 授權將被棄用，Azure Marketplace 將不再提供按需付費（PAYGO）訂閱的購買或續約服務。如需詳細資訊，請參閱<block ref="01935d0764ebde118cdd3e7d67f1c8a7" category="inline-link-rx"></block>。</block>
   <block id="28acb7d658c5017dde308a2a620ccdf7" category="list-text"><block ref="28acb7d658c5017dde308a2a620ccdf7" category="inline-link-macro-rx"></block></block>
@@ -8465,11 +8434,6 @@
   <block id="e5b886692c1530e384011352b5fa4aef" category="cell">HA 配對支援的最大資料磁碟數量</block>
   <block id="80630f9a34e70648d20c159618dc76a2" category="section-title">Azure 對 Edsv5 系列虛擬機器的支援</block>
   <block id="f6e9da0dfc2253e357c926b47bfff625" category="paragraph">從 9.14.1 版本開始，Cloud Volumes ONTAP 現在支援以下 Edsv5 系列虛擬機器。</block>
-  <block id="496064b26ed88d218c2e197b60cdd1f3" category="paragraph">若要在 Azure 的本機備援儲存設備（LRS）單一可用度區（AZ）中部署 Cloud Volumes ONTAP VM 執行個體，請為您的訂閱啟動 <block ref="fdfb47698b60e554acc8cff3a6065992" prefix=" " category="inline-code"></block> 功能。在高可用度（HA）模式下，此功能可讓您在相同可用度區的分隔容錯網域中部署節點。</block>
-  <block id="bf192443cb0b864fdba6aad4653b84d6" category="admonition">請以具有「擁有者」權限的使用者身分執行此工作。</block>
-  <block id="0f350b91a8a0e06ab9ee457813be82d6" category="list-text">從 Azure 入口網站存取 Azure Cloud Shell。如需詳細指示，請參閱<block ref="79e899e2f648988ddbca1e7b38e41ae7" category="inline-link-rx"></block>。</block>
-  <block id="d2cb21604fcfc61709b260cdc5dc5040" category="list-text">透過設定帳戶範圍並註冊功能，來註冊<block ref="fdfb47698b60e554acc8cff3a6065992" prefix=" " category="inline-code"></block> 功能：</block>
-  <block id="8470baea581aedfac8ad13eab54ae4ff" category="list-text">使用命令<block ref="64678ac842c8db5a8f68d7b221448bf7" prefix=" " category="inline-code"></block>驗證註冊狀態。如果註冊成功，輸出將類似以下範例：</block>
   <block id="6803a556b1832d4475e297c3b98b669b" category="list-text">如果 Console 代理程式服務帳戶缺少權限，並且您開始轉換，則部署將保持不變，並且該工具不會將其標記為成功。</block>
   <block id="c1745a13ac25d2c3b1721f696444a38f" category="inline-xref">復原轉換</block>
   <block id="8fb4e80eea6104a792453b45e5cd2523" category="paragraph">Cloud Volumes ONTAP 虛擬機器、磁碟和負載平衡器會持續執行，且 Deployment Manager 部署保持不變。修復服務帳戶權限 <block ref="3fe154f7cc961b48b31313ea0d069733" category="inline-xref-macro-rx"></block>，然後再次執行轉換。如果工具在建立 Infrastructure Manager 部署之前的權限檢查期間停止，則不會留下任何內容。</block>
@@ -8489,4 +8453,58 @@
   <block id="e9625abf99fa01d73fbd7119dfce2709" category="list-text"><block ref="72a8ccd4685ef8e1092f438349121a54" prefix="" category="inline-code"></block> 存在但沒有 <block ref="f631dfc7503c5d85f16c682b85b80daf" prefix=" " category="inline-code"></block> 標籤</block>
   <block id="f6550ec217398efe7e03ba2c4496392a" category="list-text"><block ref="72a8ccd4685ef8e1092f438349121a54" prefix="" category="inline-code"></block> 已鎖定或處於故障狀態</block>
   <block id="391c5b4764ec895f63c5a51d66a88928" category="paragraph">在這種情況下， Cloud Volumes ONTAP 系統仍由其 Deployment Manager 部署代管。您需要復原轉換。雖然您可以刪除失敗的轉換，但不建議這麼做，因為刪除轉換並不會放棄原則。相反地，<block ref="3fe154f7cc961b48b31313ea0d069733" category="inline-xref-macro-rx"></block>。</block>
+  <block id="8bd0f153594f6c2e71b690dffabe9725" category="summary">檢閱 Azure 中支援的 Cloud Volumes ONTAP 組態，包括磁碟類型、依授權區分的 VM 類型、磁碟大小與區域。</block>
+  <block id="dc19331208e369bae1ab023d982730d3" category="paragraph">Cloud Volumes ONTAP 支援 Azure 中單一節點系統和 HA 配對的多種儲存設備、虛擬機器和授權配置。請查看支援的磁碟類型、虛擬機器類型、磁碟大小和區域，以規劃您的 Azure 部署。</block>
+  <block id="aa10d839b1b64e380f945f7757ddce24" category="paragraph">除了使用者資料儲存設備外，NetApp 還在 Azure 上購買系統資料雲端儲存。</block>
+  <block id="82950743eca61ce53894fdcd8c044466" category="section-title">Azure（單一節點）中用於系統資料的內部磁碟</block>
+  <block id="0b73f4fe9feab3ff416f78d7a15c9b1f" category="section-title">Azure 中用於系統資料的內部磁碟（HA 配對）</block>
+  <block id="7b39e9a7aab895e4301cab6b2c4f294f" category="paragraph">當您符合下列條件時，您可以在單一可用度區域中部署 HA 配對，並使用 Premium SSD v2 代管磁碟：</block>
+  <block id="39132eb92ee20ee62995975a9e5530fd" category="paragraph">在 Azure 中，一個彙總最多可以包含 12 個大小相同的磁碟。磁碟類型和最大磁碟大小取決於您使用的是單一節點系統還是 HA 配對：</block>
+  <block id="2877b8194742e78ac1b396de2e6d28e3" category="paragraph">您可以將代管磁碟與 Azure Blob 儲存設備配對，以用於 <block ref="8ea89944316dc5317d2fdef703995c09" category="inline-link-macro-rx"></block>。</block>
+  <block id="c07a11df4f8284a8aac0623ad1310695" category="list-text">HA 配對使用兩種類型的磁碟，以更高的成本為 I/O 密集型工作負載提供高效能：</block>
+  <block id="215643cca14ee399d20007917f3f31d8" category="paragraph">有關支援的執行個體規格，請參閱<block ref="84495d3a9882d3bd6b6590d973db25e5" category="inline-link-rx"></block>。</block>
+  <block id="c1f390175a0c6328060edaab474ed365" category="list-text">E32ds_v4 ^8^</block>
+  <block id="68fc3938383d0fa230139a75b875cff4" category="list-text">E48ds_v4 ^8^</block>
+  <block id="387545827fbb0165db05080d7d15e85f" category="list-text">E80ids_v4 ^8^</block>
+  <block id="c3ef5a7477e2044073bfa99ca720f2df" category="list-text">E4ds_v5 ^3^</block>
+  <block id="0cb9d2a8dba769c177a706cf22d9f541" category="list-text">E8ds_v5 ^3^</block>
+  <block id="85ab27b7e4a46692742c1d547d11ca2b" category="list-text">E20ds_v5 ^3,8^</block>
+  <block id="7b4b8cbe90097f35e82836a7e594f905" category="list-text">E32ds_v5 ^3,8^</block>
+  <block id="9d9e87942833b7a872c82d4e2e446aca" category="list-text">E48ds_v5 ^3,8^</block>
+  <block id="6d9cadf53b54917c91f05f2d8c37249c" category="list-text">E64ds_v5 ^3,8^</block>
+  <block id="61d589349f24e308cc268cc8305e24d9" category="list-text">E32s_v3 ^1,8^</block>
+  <block id="8bf3ab9b8928db2880089467e99d4f11" category="list-text">E48s_v3 ^1,8^</block>
+  <block id="01d6c541abbe036fb1573df7624212c8" category="list-text">E64is_v3 ^1,8^</block>
+  <block id="42f5b2cc8cac2b7f3889055e6721dee9" category="list-text">E4ds_v4 ^8^</block>
+  <block id="75e8ccbcd20439f88addc98fe0db63f6" category="list-text">E8ds_v4 ^8^</block>
+  <block id="fd7e9e216ea7d7964c45d968d0b19e8a" category="list-text">^3^ Edsv5 系列虛擬機器支援 Cloud Volumes ONTAP 9.14.1 及更高版本的全新部署。您可以將現有的 Edsv4 虛擬機器類型變更或升級至 Edsv5。</block>
+  <block id="d79b71fb2889b57d0e528f56c5d285d6" category="list-text">^7^ Ebdsv5 和 E104ids_v5 虛擬機器可用於 Cloud Volumes ONTAP 9.18.1 及更新版本的全新部署與升級。您可以將現有的 Edsv4、Edsv5 或其他 Ebdsv5 虛擬機器類型變更或升級為 Ebdsv5。您可以將 Ebdsv5 或 Eidsv5 虛擬機器升級至 E104ids_v5。</block>
+  <block id="036e10d568f0ba1b18b43aae0da4163c" category="list-text">^8^ 這些 VM 類型將<block ref="d656d82278337f3ecf8db6b2a30a45f2" category="inline-link-rx"></block> 用於 VNVRAM，可提供更好的寫入效能。</block>
+  <block id="65fbfb92897acca3288ae7cda565c9fa" category="paragraph">同樣地，如果您為符合 Premium SSD v2 代管磁碟<block ref="93d849c54b6f16f950d55b20cf315192" category="inline-link-rx"></block>的環境選擇 Premium SSD 代管磁碟，主控台會自動部署 Premium SSD v2 代管磁碟。您無法切換至 Premium SSD v1 代管磁碟。</block>
+  <block id="cd929582f0a222a6c19dad9433737923" category="list-text">^5^ PAYGO Explore 不支援將資料分層到 Azure Blob 儲存設備。</block>
+  <block id="d1c7133c008c14572391bdb22c4ebdd8" category="list-text">^4^ Edsv5 系列虛擬機器支援 Cloud Volumes ONTAP 9.14.1 及更新版本在單一與多重可用度區配置中的新部署。您可以將現有的 Edsv4 虛擬機器類型變更或升級至 Edsv5。</block>
+  <block id="257ec62b9bb09f0a6e0924cd4654466a" category="list-text">^6^ 如果您為符合 Premium SSD v2 代管磁碟<block ref="93d849c54b6f16f950d55b20cf315192" category="inline-link-rx"></block>的環境選擇 Premium SSD 代管磁碟，主控台會自動部署 Premium SSD v2 代管磁碟。您無法切換至 Premium SSD v1 代管磁碟。如需單一與多個可用度區中 HA 部署系統資料的內部磁碟相關資訊，請參閱<block ref="cdd2d6d6cd77dd1a6c77272cb80ed8f9" category="inline-link-macro-rx"></block>。</block>
+  <block id="d3e9463672705bd3b3495bccd0c08fee" category="list-text">^9^ Ebdsv5 和 E104ids_v5 虛擬機器可用於 Cloud Volumes ONTAP 9.18.1 及更新版本的全新部署與升級。您可以將現有的 Edsv4、Edsv5 或其他 Ebdsv5 虛擬機器類型變更或升級為 Ebdsv5。您可以將 Ebdsv5 或 Eidsv5 虛擬機器升級至 E104ids_v5。</block>
+  <block id="95102e6c85194d76ae6b7ce8eed769b8" category="list-text">E20ds_v5 ^1,8^</block>
+  <block id="8b2d81df3d82964ca2f2ee18c1c28e7f" category="list-text">E32ds_v5 ^1,8^</block>
+  <block id="4cc6e9ac9463c42bc32125f1899e2dfc" category="list-text">E48ds_v5 ^1,8^</block>
+  <block id="f44e1f0150806d71e7ff6a38ec8d513f" category="list-text">E64ds_v5 ^1,8^</block>
+  <block id="bb2a781ca608e195d87319eb37e0c4bc" category="list-text">E4ds_v5 ^8^</block>
+  <block id="de62dc9e6dd618218ed9f89c943c535b" category="list-text">E8ds_v5 ^8^</block>
+  <block id="297592a88bc238b8ea2dc9a889318532" category="list-text">^8^ Edsv5 系列虛擬機器支援 Cloud Volumes ONTAP 9.14.1 及更新版本在單一和多個可用度區域配置中的新部署。您可以將現有的 Edsv4 虛擬機器類型變更或升級至 Edsv5。</block>
+  <block id="8ebffb5984433bd70e43ddd83879cf27" category="list-text">E8ds_v5 ^5^</block>
+  <block id="ddc9620b0ab211a4b1002af951f78972" category="list-text">E20ds_v5 ^1,5^</block>
+  <block id="486f132b0e3ccbe715a184b666cdc580" category="list-text">E32ds_v5 ^1,5^</block>
+  <block id="0cf5cb7bb203e6570aef73b30a0553d8" category="list-text">E48ds_v5 ^1,5^</block>
+  <block id="3dde3d0dcd7928267426a8c7c8e661e4" category="list-text">E64ds_v5 ^1,5^</block>
+  <block id="ea06494d6d0ca0de805f7f9f8dec1693" category="list-text">^5^ Edsv5 系列虛擬機器支援 Cloud Volumes ONTAP 9.14.1 及更高版本的全新部署。您可以將現有的 Edsv4 虛擬機器類型變更或升級至 Edsv5。</block>
+  <block id="f848a9498ea992236241895791880531" category="list-text">E4ds_v5 ^4^</block>
+  <block id="998c4ddd6cd5003c5607ba3c503f060c" category="list-text">^4^ Cloud Volumes ONTAP 9.14.1 及更高版本的新部署支援 Edsv5 系列虛擬機器。您可以將現有的 Edsv4 虛擬機器類型變更或升級至 Edsv5。</block>
+  <block id="7e4a7086b79bf35263b89ada99c0faa3" category="paragraph">若要在 Azure 的本機備援儲存設備 (LRS) 單一可用度區 (AZ) 中部署 Cloud Volumes ONTAP VM 執行個體，請為您的訂閱啟動 Microsoft<block ref="fdfb47698b60e554acc8cff3a6065992" prefix=" " category="inline-code"></block> 功能。在高可用度（HA）模式下，此功能可讓您在相同可用度區的分隔容錯網域中部署節點。</block>
+  <block id="c3f8ce3d677b4ec2cfbd8d1b970709ef" category="paragraph">請以具有「擁有者」權限的使用者身分執行下列步驟：</block>
+  <block id="e7286c4e307a97c776eff6ab4e8ba851" category="list-text">從 Azure 入口網站存取 Azure Cloud Shell。如需詳細資訊，請參閱<block ref="79e899e2f648988ddbca1e7b38e41ae7" category="inline-link-rx"></block>。</block>
+  <block id="472f594d23164a9beaca05e0d7ade09f" category="list-text">執行此命令以註冊 <block ref="fdfb47698b60e554acc8cff3a6065992" prefix=" " category="inline-code"></block> 功能：</block>
+  <block id="b395cf272b3b8a80dc6a30efd26b7d4b" category="paragraph">az account set -s _&lt;Azure_subscription_name_or_ID&gt;_ az feature register --name VMOrchestratorZonalMultiFD --namespace Microsoft.Compute</block>
+  <block id="40f974be377190725820b48a37ccbc55" category="list-text">執行此命令驗證註冊狀態，該命令將傳回類似於此範例的輸出：</block>
+  <block id="c714fed49c96ca7466055ddd7dd981ba" category="paragraph">az feature show -n VMOrchestratorZonalMultiFD --namespace Microsoft.Compute { "id": "/subscriptions/_&lt;ID&gt;_/providers/Microsoft.Features/providers/Microsoft.Compute/features/VMOrchestratorZonalMultiFD", "name": "Microsoft.Compute/VMOrchestratorZonalMultiFD", "properties": { "state": "Registered" }, "type": "Microsoft.Features/providers/features" }</block>
 </blocks>
